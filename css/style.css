@@ -338,3 +338,93 @@ footer {
 footer a {
   color: var(--text-white) !important;
 }
+/* ========== 移动端优化（手机舒适版） ========== */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* 导航 */
+  .nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand-text {
+    font-size: 20px;
+  }
+
+  /* 首屏Hero */
+  .hero h1 {
+    font-size: 28px !important;
+    line-height: 1.3;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+
+  /* 产品卡片，单列，加宽内边距 */
+  .product-card {
+    width: 100% !important;
+    margin-bottom: 24px;
+  }
+  .product-body h3 {
+    font-size: 18px;
+  }
+  .product-body p {
+    font-size: 14px;
+  }
+
+  /* 按钮加大，方便手指点击 */
+  .btn {
+    padding: 12px 20px !important;
+    font-size: 15px;
+  }
+
+  /* 分类筛选按钮自动换行 */
+  .filter-wrap {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  /* 优势模块 */
+  .value-item {
+    padding: 18px;
+  }
+
+  /* 页脚 */
+  footer {
+    padding: 30px 16px;
+  }
+  footer div {
+    margin-bottom: 20px;
+  }
+}
+
+/* 超小屏（400px以内）微调 */
+@media (max-width: 400px) {
+  .hero h1 {
+    font-size: 24px !important;
+  }
+  .media-wrap video,
+  .media-wrap img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* 图片、视频强制自适应，手机不会溢出横向滚动 */
+.media-wrap img,
+.media-wrap video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

@@ -214,3 +214,127 @@ footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 32px 0; c
   border-radius: 50%;
   display: inline-block;
 }
+/* ========== 全站深蓝主题：底色深蓝，字体白色 ========== */
+:root {
+  --bg-deep: #0B2545;        /* 整站主底色：深藏蓝 */
+  --bg-card: #14365C;        /* 卡片底色：稍浅一点的蓝 */
+  --bg-card-hover: #1C4A7A;  /* 卡片悬浮 */
+  --text-white: #FFFFFF;    /* 主文字：白色 */
+  --text-light: #DCE7F5;    /* 次要文字：浅蓝白 */
+  --accent: #3FA7E0;        /* 高亮：亮蓝（按钮、链接、标签） */
+  --border: rgba(255,255,255,0.12);
+}
+
+/* 整站底色与字体 */
+body {
+  background-color: var(--bg-deep) !important;
+  color: var(--text-white) !important;
+}
+
+/* 头部导航 */
+header {
+  background-color: var(--bg-deep) !important;
+  border-bottom: 1px solid var(--border);
+}
+.nav a,
+.brand-text {
+  color: var(--text-white) !important;
+}
+.nav a:hover {
+  color: var(--accent) !important;
+}
+
+/* Hero 区 */
+.hero {
+  background-color: var(--bg-deep) !important;
+  color: var(--text-white) !important;
+}
+.hero p {
+  color: var(--text-light) !important;
+}
+.hero h1 em {
+  color: var(--accent) !important;
+}
+
+/* 通用按钮 */
+.btn {
+  background-color: var(--accent) !important;
+  color: #0B2545 !important;
+  border: none;
+}
+.btn:hover {
+  background-color: #6FBEEB !important;
+}
+.btn-ghost {
+  background-color: transparent !important;
+  color: var(--text-white) !important;
+  border: 1px solid var(--text-white);
+}
+
+/* 板块标题 */
+.section-head h2,
+.value-strip h3 {
+  color: var(--text-white) !important;
+}
+.section-head p {
+  color: var(--text-light) !important;
+}
+
+/* 分类筛选按钮 */
+.filter-btn {
+  background-color: var(--bg-card) !important;
+  color: var(--text-light) !important;
+  border: 1px solid var(--border);
+}
+.filter-btn.active {
+  background-color: var(--accent) !important;
+  color: #0B2545 !important;
+}
+.filter-btn:hover {
+  background-color: var(--bg-card-hover) !important;
+}
+
+/* 产品卡片 */
+.product-card {
+  background-color: var(--bg-card) !important;
+  color: var(--text-white) !important;
+  border: 1px solid var(--border);
+}
+.product-card:hover {
+  background-color: var(--bg-card-hover) !important;
+  border-color: var(--accent);
+}
+.product-body h3 {
+  color: var(--text-white) !important;
+}
+.product-body p {
+  color: var(--text-light) !important;
+}
+.product-tag {
+  color: var(--accent) !important;
+}
+.inquire {
+  color: var(--accent) !important;
+}
+
+/* 优势说明区块 */
+.value-item {
+  background-color: var(--bg-card) !important;
+  color: var(--text-white) !important;
+  border: 1px solid var(--border);
+}
+.value-item p {
+  color: var(--text-light) !important;
+}
+.ico {
+  color: var(--accent) !important;
+}
+
+/* 页脚 */
+footer {
+  background-color: #081B36 !important;
+  color: var(--text-light) !important;
+}
+footer a {
+  color: var(--text-white) !important;
+}

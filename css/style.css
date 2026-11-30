@@ -451,3 +451,39 @@ footer a {
     border-radius: 999px;
   }
 }
+/* 导航文字、汉堡图标白色 */
+header .nav a,
+header .brand-text,
+header .logo-text,
+.mobile-menu a,
+.menu-icon,
+.hamburger {
+  color: #ffffff !important;
+}
+header .nav a:hover,
+.mobile-menu a:hover {
+  color: var(--accent) !important;
+}
+
+/* Hero 区域统一深蓝背景 */
+.hero {
+  background-color: var(--bg-deep) !important;
+}
+
+/* 白色运营卡片改成深色卡片样式 */
+.location-card,
+.contact-card {
+  background-color: var(--bg-card) !important;
+  color: var(--text-white) !important;
+  border: 1px solid var(--border);
+}
+.location-card p,
+.contact-card p,
+.location-card a,
+.contact-card a {
+  color: var(--text-light) !important;
+}
+.location-card h3,
+.contact-card h3 {
+  color: var(--text-white) !important;
+}

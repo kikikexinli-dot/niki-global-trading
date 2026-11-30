@@ -428,3 +428,26 @@ footer a {
   height: auto;
   display: block;
 }
+/* 联系卡片改成深色主题 */
+.contact-card {
+  background-color: var(--bg-card) !important;
+  color: var(--text-white) !important;
+}
+.contact-card p,
+.contact-card a {
+  color: var(--text-light) !important;
+}
+.contact-card .icon {
+  color: var(--accent) !important;
+}
+
+/* 中间空白区域（hero）去掉白色背景 */
+.hero {
+  background-color: var(--bg-deep) !important;
+}
+@media (max-width:768px){
+  .hero .btn {
+    width: 80%;
+    border-radius: 999px;
+  }
+}
